@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Immersive Dynamic Image Gallery</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <h1>Image Gallery</h1>
+        <div class="filter-bar">
+            <input type="text" id="searchInput" placeholder="Search images...">
+            <div class="tabs">
+                <button class="tab-btn active" data-filter="all">All</button>
+                <button class="tab-btn" data-filter="nature">Nature</button>
+                <button class="tab-btn" data-filter="architecture">Architecture</button>
+                <button class="tab-btn" data-filter="tech">Tech</button>
+            </div>
+        </div>
+        <div class="gallery" id="gallery">
+            <div class="gallery-item" data-category="nature">
+                <img src="https://picsum.photos/id/10/400/300" alt="Nature 1">
+            </div>
+            <div class="gallery-item" data-category="architecture">
+                <img src="https://picsum.photos/id/20/400/300" alt="Architecture 1">
+            </div>
+            <div class="gallery-item" data-category="tech">
+                <img src="https://picsum.photos/id/30/400/300" alt="Tech 1">
+            </div>
+            <div class="gallery-item" data-category="nature">
+                <img src="https://picsum.photos/id/40/400/300" alt="Nature 2">
+            </div>
+            <div class="gallery-item" data-category="architecture">
+                <img src="https://picsum.photos/id/50/400/300" alt="Architecture 2">
+            </div>
+            <div class="gallery-item" data-category="tech">
+                <img src="https://picsum.photos/id/60/400/300" alt="Tech 2">
+            </div>
+        </div>
+        <p id="noResults" style="display:none; text-align:center; color:#888; margin-top:20px;">
+            No images found. Try a different search or category.
+        </p>
+        <div class="modal" id="modal">
+            <span class="modal-close" id="modalClose">&times;</span>
+            <span class="modal-prev" id="modalPrev">&#10094;</span>
+            <img class="modal-content" id="modalImg">
+            <span class="modal-next" id="modalNext">&#10095;</span>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
